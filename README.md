@@ -53,10 +53,12 @@ delete.php   Delete action
 style.css    Layout and visual styling
 script.js    Client-side validation and delete confirmation
 database.sql Database and table creation
-Project_Presentation.pptx Viva / project explanation slides
-Viva_Notes.txt Short speaking notes and likely questions
 
 IMPORTANT
 - This is a beginner educational mini-project, not a production-ready system.
 - Use test data for your demonstration.
 - Do not expose a public server with the default XAMPP root account.
+
+## Screenshot
+<img width="1913" height="961" alt="image" src="https://github.com/user-attachments/assets/54bf42fb-8b91-4854-928e-e0e4d2ea61e4" />
+
