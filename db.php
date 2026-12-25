@@ -1,0 +1,15 @@
+<?php
+// Database connection settings for the default XAMPP installation.
+$host = "localhost";
+$username = "root";
+$password = "";
+$database = "student_management";
+
+$conn = new mysqli($host, $username, $password, $database);
+
+if ($conn->connect_error) {
+    die("Database connection failed. Check that MySQL is running and database.sql has been imported.");
+}
+
+$conn->set_charset("utf8mb4");
+?>
