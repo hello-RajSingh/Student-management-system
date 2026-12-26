@@ -67,5 +67,7 @@ IMPORTANT
 - Do not expose a public server with the default XAMPP root account.
 
 ## Screenshot
-<img width="1913" height="961" alt="image" src="https://github.com/user-attachments/assets/54bf42fb-8b91-4854-928e-e0e4d2ea61e4" />
+<img width="1913" height="963" alt="image" src="https://github.com/user-attachments/assets/f5926db9-aa23-494c-8f28-7a2d367a7786" />
+
+
 
