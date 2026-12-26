@@ -1,6 +1,13 @@
 STUDENT MANAGEMENT SYSTEM — XAMPP SETUP
 =========================================
 
+## Live Demo
+
+- **URL:** [https://student-portal.infy.click](https://student-portal.infy.click)
+- **Hosting:** InfinityFree (PHP + MySQL)
+- **Note:** Feel free to test adding, searching, and deleting dummy student records. Please avoid entering real personal details.
+
+
 FEATURES
 - Add a student (enrollment number, name, email, department, semester)
 - Display student records from MySQL
